@@ -184,26 +184,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .h3-cart-item__remove:hover { color: #C62828; background: #FDECEC; }
 
 /* =========================================================
-   5. CAMPOS
-   ========================================================= */
-.h3-field { display: block; margin: 0 0 14px; }
-.h3-field span { display: block; margin-bottom: 6px; font-size: 13px; font-weight: bold; color: #1F2937; }
-.h3-field em { font-style: normal; font-weight: normal; color: #6B7280; }
-.h3-field input,
-.h3-field select,
-.h3-field textarea {
-  width: 100%; padding: 11px 14px; border: 1px solid #E3E6EC; border-radius: 12px;
-  background: #F4F6FA; font: 14px/1.4 Arial, Helvetica, sans-serif; color: #374151;
-}
-.h3-field textarea { resize: vertical; }
-.h3-field input:focus,
-.h3-field select:focus,
-.h3-field textarea:focus { outline: none; border-color: #9FB3E0; background: #ffffff; }
-
-.h3-qp__note { margin: 20px 0 0; }
-
-/* =========================================================
-   6. RESUMO
+   5. RESUMO
    ========================================================= */
 .h3-qp__side { position: sticky; top: 24px; }
 .h3-qp__side-title { margin: 0 0 12px; font-size: 18px; color: #1F3466; }
@@ -240,8 +221,21 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .h3-qp__wa:hover { background: #E9FBF0; }
 .h3-qp__help p { margin: 10px 0 0; font-size: 13px; color: #6B7280; }
 
+/* Conta logada */
+.h3-qp__user {
+  display: flex; align-items: center; gap: 12px;
+  margin: 0 0 16px; padding: 12px 14px;
+  background: #F4F6FA; border-radius: 14px;
+}
+.h3-qp__user svg {
+  flex: none; width: 36px; height: 36px; padding: 8px;
+  border-radius: 50%; background: #E8EDF7; color: #2F4A8B;
+}
+.h3-qp__user span { display: block; font-size: 12px; color: #6B7280; }
+.h3-qp__user strong { font-size: 14px; color: #1F2937; }
+
 /* =========================================================
-   7. RESPONSIVO
+   6. RESPONSIVO
    ========================================================= */
 @media (max-width: 1024px) {
   .h3-qp__grid { grid-template-columns: 1fr; }
