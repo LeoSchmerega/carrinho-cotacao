@@ -1,0 +1,272 @@
+/* =========================================================
+   INDUSLAB – PÁGINA DE COTAÇÃO (protótipo, prefixo h3-)
+   Arquivo: cotacao.css · usado só em cotacao.html
+   ========================================================= */
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #374151;
+  background: #F4F6FA;
+}
+
+.h3-container { max-width: 1320px; margin: 0 auto; padding: 0 24px; }
+
+svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.h3-kicker {
+  margin: 0 0 6px; font-size: 12px; font-weight: bold; letter-spacing: 2px;
+  text-transform: uppercase; color: #2F4A8B;
+}
+
+/* =========================================================
+   1. BARRA DO PROTÓTIPO (não vai para o site)
+   ========================================================= */
+.h3-proto {
+  position: relative; z-index: 40;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 56px; padding: 8px 24px;
+  background: #16264D;
+}
+.h3-proto__label { font-size: 13px; font-weight: bold; color: #D6DEEF; }
+.h3-proto__btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  height: 40px; padding: 0 20px; border-radius: 999px;
+  background: #ffffff; color: #16264D; text-decoration: none;
+  font-size: 14px; font-weight: bold; white-space: nowrap;
+  transition: transform .2s ease, background .2s ease;
+}
+.h3-proto__btn svg { width: 18px; height: 18px; stroke-width: 2; }
+.h3-proto__btn:hover { transform: scale(1.04); background: #E8EDF7; }
+
+/* =========================================================
+   2. CABEÇALHO SIMPLIFICADO DO SITE
+   ========================================================= */
+.h3-site { position: relative; z-index: 20; background: #ffffff; border-bottom: 1px solid #E3E6EC; }
+.h3-site__bar { background: #2F4A8B; color: #ffffff; font-size: 12px; padding: 7px 0; text-align: center; }
+
+.h3-site__main { display: flex; align-items: center; gap: 32px; height: 84px; }
+.h3-site__logo {
+  font-size: 30px; font-weight: bold; color: #2F4A8B; text-decoration: none; letter-spacing: -.5px;
+}
+.h3-site__search {
+  flex: 1; max-width: 560px; display: flex; align-items: center; gap: 10px;
+  height: 44px; padding: 0 18px; border: 1px solid #D6DEEF; border-radius: 999px;
+  color: #6B7280; font-size: 14px; background: #F4F6FA;
+}
+.h3-site__search svg { width: 18px; height: 18px; }
+
+.h3-site__icons { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+.h3-mini-wrap { position: relative; }
+.h3-site__icon {
+  position: relative; display: grid; place-items: center; width: 44px; height: 44px;
+  border-radius: 50%; color: #1F2937;
+}
+.h3-site__icon svg { width: 22px; height: 22px; }
+.h3-site__icon:hover,
+.h3-site__icon.is-active { background: #E8EDF7; color: #2F4A8B; }
+.h3-site__badge {
+  position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; padding: 0 5px;
+  border-radius: 999px; background: #2F4A8B; color: #ffffff;
+  font-size: 11px; font-weight: bold; line-height: 18px; text-align: center;
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+/* =========================================================
+   3. ESTRUTURA DA PÁGINA
+   ========================================================= */
+.h3-qp { padding: 24px 0 96px; }
+
+.h3-qp__crumbs { font-size: 13px; color: #6B7280; margin-bottom: 18px; }
+.h3-qp__crumbs a { color: #2F4A8B; text-decoration: none; }
+.h3-qp__crumbs span { margin: 0 6px; color: #9FB3E0; }
+
+/* Etapas */
+.h3-qp__steps { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0 0 26px; padding: 0; }
+.h3-qp__steps li {
+  display: flex; align-items: center; gap: 8px; padding: 7px 16px 7px 7px; border-radius: 999px;
+  background: #ffffff; border: 1px solid #E3E6EC; font-size: 13px; font-weight: bold; color: #6B7280;
+}
+.h3-qp__steps li span {
+  display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+  background: #E8EDF7; color: #2F4A8B; font-size: 12px;
+}
+.h3-qp__steps li.is-active { background: #2F4A8B; border-color: #2F4A8B; color: #ffffff; }
+.h3-qp__steps li.is-active span { background: #ffffff; }
+
+/* Título */
+.h3-qp__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 24px; }
+.h3-qp__title { margin: 0; font-size: 30px; color: #1F3466; }
+.h3-qp__back {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 14px; font-weight: bold; color: #2F4A8B; text-decoration: none;
+}
+.h3-qp__back svg { width: 18px; height: 18px; }
+.h3-qp__back:hover { text-decoration: underline; }
+
+/* Grade: itens + resumo */
+.h3-qp__grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 24px; align-items: start; }
+
+.h3-qp__items,
+.h3-qp__side { background: #ffffff; border: 1px solid #E3E6EC; border-radius: 24px; padding: 24px; }
+
+.h3-qp__items-head {
+  display: flex; justify-content: space-between; padding: 0 64px 12px 4px; margin-bottom: 12px;
+  border-bottom: 1px solid #E3E6EC;
+  font-size: 12px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #1F3466;
+}
+
+/* =========================================================
+   4. ITENS
+   ========================================================= */
+.h3-cart__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+
+.h3-cart-item__card {
+  display: grid; grid-template-columns: 104px 1fr auto auto; gap: 20px; align-items: center;
+  padding: 16px; background: #F4F6FA; border-radius: 20px;
+  transition: background .2s, box-shadow .2s;
+}
+.h3-cart-item__card:hover {
+  background: #ffffff;
+  box-shadow: inset 0 0 0 1.5px #9FB3E0, 0 8px 20px rgba(22, 38, 77, .08);
+}
+
+.h3-cart-item__img {
+  display: grid; place-items: center; width: 104px; height: 104px; padding: 8px;
+  background: #ffffff; border-radius: 16px; box-shadow: 0 6px 16px rgba(22, 38, 77, .10);
+}
+.h3-cart-item__img img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+.h3-cart-item__info { min-width: 0; }
+.h3-cart-item__brand {
+  margin: 0 0 4px; font-size: 11px; font-weight: bold; letter-spacing: 1.5px;
+  text-transform: uppercase; color: #6B7280;
+}
+.h3-cart-item__name {
+  margin: 0 0 3px; font-size: 16px; line-height: 1.3;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.h3-cart-item__name a { color: #1F2937; text-decoration: none; }
+.h3-cart-item__name a:hover { color: #2F4A8B; }
+.h3-cart-item__desc {
+  margin: 0 0 8px; font-size: 13px; color: #6B7280;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.h3-cart-item__sku {
+  margin: 0; font-size: 13px; font-weight: bold; color: #1F3466;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+/* Quantidade */
+.h3-cart-qty {
+  display: flex; align-items: center; gap: 2px;
+  height: 40px; padding: 0 6px; border: 1px solid #D6DEEF; border-radius: 999px; background: #ffffff;
+}
+.h3-cart-qty button {
+  width: 26px; height: 26px; border: 0; border-radius: 50%; background: transparent;
+  color: #1F2937; font-size: 17px; line-height: 1; cursor: pointer;
+}
+.h3-cart-qty button:hover { background: #E8EDF7; color: #2F4A8B; }
+.h3-cart-qty span { min-width: 28px; text-align: center; font-size: 14px; font-weight: bold; color: #1F2937; }
+
+/* Lixeira */
+.h3-cart-item__remove {
+  display: grid; place-items: center; width: 32px; height: 32px;
+  border: 0; border-radius: 50%; background: transparent; color: #6B7280; cursor: pointer;
+  transition: color .2s, background .2s;
+}
+.h3-cart-item__remove svg { width: 18px; height: 18px; }
+.h3-cart-item__remove:hover { color: #C62828; background: #FDECEC; }
+
+/* =========================================================
+   5. CAMPOS
+   ========================================================= */
+.h3-field { display: block; margin: 0 0 14px; }
+.h3-field span { display: block; margin-bottom: 6px; font-size: 13px; font-weight: bold; color: #1F2937; }
+.h3-field em { font-style: normal; font-weight: normal; color: #6B7280; }
+.h3-field input,
+.h3-field select,
+.h3-field textarea {
+  width: 100%; padding: 11px 14px; border: 1px solid #E3E6EC; border-radius: 12px;
+  background: #F4F6FA; font: 14px/1.4 Arial, Helvetica, sans-serif; color: #374151;
+}
+.h3-field textarea { resize: vertical; }
+.h3-field input:focus,
+.h3-field select:focus,
+.h3-field textarea:focus { outline: none; border-color: #9FB3E0; background: #ffffff; }
+
+.h3-qp__note { margin: 20px 0 0; }
+
+/* =========================================================
+   6. RESUMO
+   ========================================================= */
+.h3-qp__side { position: sticky; top: 24px; }
+.h3-qp__side-title { margin: 0 0 12px; font-size: 18px; color: #1F3466; }
+.h3-qp__rows { list-style: none; margin: 0 0 20px; padding: 0; }
+.h3-qp__rows li {
+  display: flex; justify-content: space-between; padding: 10px 0;
+  border-bottom: 1px dashed #D6DEEF; font-size: 14px;
+}
+.h3-qp__rows strong { color: #1F2937; }
+
+/* Botão principal */
+.h3-cart__cta {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  height: 44px; padding: 0 18px; border-radius: 14px;
+  background: #16264D; color: #ffffff; text-decoration: none;
+  font-size: 14px; font-weight: bold; white-space: nowrap;
+  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+}
+.h3-cart__cta svg { width: 18px; height: 18px; }
+.h3-cart__cta:hover {
+  transform: scale(1.04); background: #2F4A8B; box-shadow: 0 8px 20px rgba(22, 38, 77, .18);
+}
+.h3-cart__cta--block { width: 100%; height: 48px; font-size: 15px; }
+.h3-cart__cta--block:hover { transform: scale(1.02); }
+
+.h3-qp__hint { margin: 10px 0 0; font-size: 12px; line-height: 1.5; color: #6B7280; text-align: center; }
+
+.h3-qp__help { margin-top: 18px; padding-top: 18px; border-top: 1px solid #E3E6EC; text-align: center; }
+.h3-qp__wa {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px;
+  border: 1px solid #25D366; color: #11806A; font-size: 13px; font-weight: bold; text-decoration: none;
+}
+.h3-qp__wa svg { width: 18px; height: 18px; stroke: #25D366; }
+.h3-qp__wa:hover { background: #E9FBF0; }
+.h3-qp__help p { margin: 10px 0 0; font-size: 13px; color: #6B7280; }
+
+/* =========================================================
+   7. RESPONSIVO
+   ========================================================= */
+@media (max-width: 1024px) {
+  .h3-qp__grid { grid-template-columns: 1fr; }
+  .h3-qp__side { position: static; }
+}
+
+@media (max-width: 680px) {
+  .h3-container { padding: 0 16px; }
+
+  .h3-proto { padding: 8px 16px; }
+  .h3-proto__label { font-size: 12px; }
+  .h3-proto__btn { height: 36px; padding: 0 14px; font-size: 13px; }
+
+  .h3-site__main { gap: 12px; height: 68px; }
+  .h3-site__logo { font-size: 24px; }
+  .h3-site__search { display: none; }
+
+  .h3-qp__title { font-size: 24px; }
+  .h3-qp__head { flex-direction: column; align-items: flex-start; }
+  .h3-qp__items,
+  .h3-qp__side { padding: 16px; border-radius: 20px; }
+  .h3-qp__items-head { display: none; }
+
+  .h3-cart-item__card { grid-template-columns: 72px 1fr auto; gap: 12px; }
+  .h3-cart-item__img { width: 72px; height: 72px; }
+  .h3-cart-item__info { grid-column: 2 / 4; }
+  .h3-cart-qty { grid-column: 1 / 3; justify-self: start; }
+}
