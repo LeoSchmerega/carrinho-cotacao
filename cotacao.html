@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pedido de cotação | Induslab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="h3-page">
+
+<!-- Barra do protótipo (só para a apresentação) -->
+<div class="h3-proto">
+  <span class="h3-proto__label">Protótipo · Induslab</span>
+  <a href="carrinho.html" class="h3-proto__btn">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    Ver mini-carrinho
+  </a>
+</div>
+
+<!-- Cabeçalho simplificado do site (só para contexto) -->
+<header class="h3-site">
+  <div class="h3-site__bar">
+    <div class="h3-container">Solicite sua cotação · Atendimento 0800 444 0009</div>
+  </div>
+  <div class="h3-container h3-site__main">
+    <a href="carrinho.html" class="h3-site__logo">induslab</a>
+
+    <div class="h3-site__search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <span>Digite sua busca</span>
+    </div>
+
+    <nav class="h3-site__icons" aria-label="Atalhos">
+      <a href="#" class="h3-site__icon" aria-label="Minha conta">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+      </a>
+      <a href="#" class="h3-site__icon" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
+      </a>
+      <div class="h3-mini-wrap">
+        <a href="carrinho.html" class="h3-site__icon" aria-label="Minha cotação (2 itens)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l3 3v13H5V4h3zM9 11h6M9 15h4"/></svg>
+          <span class="h3-site__badge">2</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="h3-qp">
+  <div class="h3-container">
+
+    <nav class="h3-qp__crumbs" aria-label="Você está em">
+      <a href="#">Início</a><span>/</span>Pedido de cotação
+    </nav>
+
+    <ol class="h3-qp__steps" aria-label="Etapas da cotação">
+      <li class="is-active"><span>1</span> Produtos</li>
+      <li><span>2</span> Dados de entrega</li>
+      <li><span>3</span> Proposta por e-mail</li>
+    </ol>
+
+    <header class="h3-qp__head">
+      <div>
+        <p class="h3-kicker">Cotação</p>
+        <h1 class="h3-qp__title">Pedido de cotação</h1>
+      </div>
+      <a href="carrinho.html" class="h3-qp__back">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        Continuar adicionando produtos
+      </a>
+    </header>
+
+    <div class="h3-qp__grid">
+
+      <!-- Itens -->
+      <section class="h3-qp__items" aria-label="Produtos na cotação">
+        <div class="h3-qp__items-head">
+          <span>Produto</span>
+          <span>Quantidade</span>
+        </div>
+
+        <ul class="h3-cart__list">
+          <li class="h3-cart-item h3-cart-item--lg">
+            <div class="h3-cart-item__card">
+              <a href="#" class="h3-cart-item__img">
+                <img src="img/leitor-microplacas-victor-kira.png" alt="Leitor de microplacas VICTOR Kira">
+              </a>
+              <div class="h3-cart-item__info">
+                <p class="h3-cart-item__brand">Revvity</p>
+                <h2 class="h3-cart-item__name"><a href="#">Leitor de Microplacas VICTOR Kira</a></h2>
+                <p class="h3-cart-item__desc">Leitor de microplacas</p>
+                <p class="h3-cart-item__sku">SKU IN10000000</p>
+              </div>
+              <div class="h3-cart-qty h3-cart-qty--box">
+                <button type="button" aria-label="Diminuir">&minus;</button>
+                <span>1</span>
+                <button type="button" aria-label="Aumentar">+</button>
+              </div>
+              <button type="button" class="h3-cart-item__remove" aria-label="Remover item">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>
+              </button>
+            </div>
+          </li>
+
+          <li class="h3-cart-item h3-cart-item--lg">
+            <div class="h3-cart-item__card">
+              <a href="#" class="h3-cart-item__img">
+                <img src="img/microscopio-panthera-e2-moticam-bti10.jpg" alt="Microscópio Panthera E2 com Moticam BTI10">
+              </a>
+              <div class="h3-cart-item__info">
+                <p class="h3-cart-item__brand">Motic</p>
+                <h2 class="h3-cart-item__name"><a href="#">Microscópio Panthera E2 com Moticam BTI10</a></h2>
+                <p class="h3-cart-item__desc">Microscópio trinocular com câmera tablet</p>
+                <p class="h3-cart-item__sku">SKU C2+BMH4000X</p>
+              </div>
+              <div class="h3-cart-qty h3-cart-qty--box">
+                <button type="button" aria-label="Diminuir">&minus;</button>
+                <span>2</span>
+                <button type="button" aria-label="Aumentar">+</button>
+              </div>
+              <button type="button" class="h3-cart-item__remove" aria-label="Remover item">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>
+              </button>
+            </div>
+          </li>
+        </ul>
+
+        <label class="h3-field h3-qp__note">
+          <span>Observações para o comercial <em>(opcional)</em></span>
+          <textarea rows="3" placeholder="Ex.: preciso de certificado de calibração, prazo de entrega, licitação..."></textarea>
+        </label>
+      </section>
+
+      <!-- Resumo -->
+      <aside class="h3-qp__side" aria-label="Resumo da cotação">
+        <h2 class="h3-qp__side-title">Resumo da cotação</h2>
+
+        <ul class="h3-qp__rows">
+          <li><span>Produtos</span><strong>2</strong></li>
+          <li><span>Unidades</span><strong>3</strong></li>
+        </ul>
+
+        <label class="h3-field">
+          <span>Referência <em>(opcional)</em></span>
+          <input type="text" placeholder="Nº do pedido interno ou projeto">
+        </label>
+
+        <label class="h3-field">
+          <span>Endereço de entrega</span>
+          <select><option>Selecione o endereço</option></select>
+        </label>
+
+        <label class="h3-field">
+          <span>Método de envio</span>
+          <select><option>Selecione o método</option></select>
+        </label>
+
+        <a href="#" class="h3-cart__cta h3-cart__cta--block">
+          Solicitar orçamento
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <p class="h3-qp__hint">Você recebe a proposta com preço e prazo por e-mail. Sem compromisso de compra.</p>
+
+        <div class="h3-qp__help">
+          <a href="#" class="h3-qp__wa">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>
+            Dúvidas? Fale no WhatsApp
+          </a>
+          <p>ou ligue <strong>0800 444 0009</strong></p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<!-- Navegação da apresentação -->
+<nav class="h3-demo" aria-label="Telas do protótipo">
+  <span>Visualizar:</span>
+  <a href="carrinho.html">Mini-carrinho</a>
+  <a href="cotacao.html" class="is-active">Página de cotação</a>
+</nav>
+
+</body>
+</html>
